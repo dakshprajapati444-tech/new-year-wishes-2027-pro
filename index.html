@@ -1,36 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang=en>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta charset=UTF-8 />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>NEW YEAR WISHES BY DAKSH PRAJAPATI — 2027 Pro Edition</title>
-  <meta name="theme-color" content="#050B18" />
-  <meta name="description" content="NEW YEAR WISHES BY DAKSH PRAJAPATI — Futuristic 2027 Pro Edition interactive experience." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#140A2E">
+  <meta name="description" content="NEW YEAR WISHES BY DAKSH PRAJAPATI — Futuristic 2027 Pro Edition interactive experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&amp;family=Baloo+Bhai+2:wght@400;600;800&amp;display=swap" rel="stylesheet">
   <style>
     /* =========================================================================
        1. DESIGN SYSTEM & TOKENS
        ========================================================================= */
     :root {
-      --bg: #050b18;
-      --deep: #081426;
-      --black: #02050c;
-      --cyan: #00e5ff;
-      --icy: #a5f3fc;
+      --bg: #0e0b14;
+      --deep: #1d0f3d;
+      --black: #08060c;
+      --cyan: #ffb627;
+      --icy: #ffb627;
       --chrome: #dce6f1;
       --pearl: #f8fafc;
-      --violet: #a78bfa;
-      --gold: #ffd36a;
-      --gold-deep: #f59e0b;
+      --violet: #ffb627;
+      --gold: #ffb627;
+      --gold-deep: #ffb627;
       --muted: rgba(220, 230, 241, 0.72);
-      --border: rgba(165, 243, 252, 0.22);
-      --border-gold: rgba(255, 211, 106, 0.42);
-      --card: linear-gradient(155deg, rgba(13, 29, 54, 0.8), rgba(4, 10, 22, 0.92));
+      --border: rgba(246, 241, 232, 0.22);
+      --border-gold: rgba(255, 182, 39, 0.42);
+      --card: linear-gradient(155deg, rgba(32, 27, 42, 0.8), rgba(18, 15, 25, 0.92));
       --ease: cubic-bezier(0.16, 1, 0.3, 1);
-      --font-main: "Space Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Gujarati", "Noto Sans Devanagari", sans-serif;
-      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      --font-main: "Baloo 2", "Baloo Bhai 2", system-ui, sans-serif;
+      --font-mono: "Baloo 2", "Baloo Bhai 2", system-ui, sans-serif;
     }
 
     *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -39,7 +40,7 @@
       margin: 0;
       min-height: 100vh;
       min-height: 100dvh;
-      background: radial-gradient(ellipse 120% 80% at 50% -10%, #0d2547 0%, var(--bg) 58%, var(--black) 100%);
+      background: radial-gradient(ellipse 120% 80% at 50% -10%, #211b2d 0%, var(--bg) 58%, var(--black) 100%);
       color: var(--pearl);
       font-family: var(--font-main);
       overflow-x: hidden;
@@ -52,7 +53,7 @@
       inset: 0;
       pointer-events: none;
       z-index: 1;
-      background: radial-gradient(520px circle at var(--mx, 50vw) var(--my, 35vh), rgba(0, 229, 255, 0.065), transparent 65%);
+      background: radial-gradient(520px circle at var(--mx, 50vw) var(--my, 35vh), rgba(255, 182, 39, 0.065), transparent 65%);
     }
 
     canvas#bgCanvas {
@@ -74,13 +75,13 @@
     }
     .geo {
       position: absolute;
-      border: 1px solid rgba(0, 229, 255, 0.14);
+      border: 1px solid rgba(255, 182, 39, 0.14);
       border-radius: 18px;
       animation: floatGeo 18s ease-in-out infinite;
     }
     .geo.g1 { width: 110px; height: 110px; top: 14%; left: 6%; transform: rotate(22deg); }
-    .geo.g2 { width: 78px; height: 78px; bottom: 16%; right: 8%; border-radius: 50%; border-color: rgba(167, 139, 250, 0.16); animation-delay: -6s; }
-    .geo.g3 { width: 64px; height: 64px; top: 62%; left: 10%; transform: rotate(45deg); border-color: rgba(255, 211, 106, 0.12); animation-delay: -11s; }
+    .geo.g2 { width: 78px; height: 78px; bottom: 16%; right: 8%; border-radius: 50%; border-color: rgba(255, 182, 39, 0.16); animation-delay: -6s; }
+    .geo.g3 { width: 64px; height: 64px; top: 62%; left: 10%; transform: rotate(45deg); border-color: rgba(255, 182, 39, 0.12); animation-delay: -11s; }
     @keyframes floatGeo {
       0%, 100% { transform: translateY(0) rotate(0deg); }
       50% { transform: translateY(-18px) rotate(16deg); }
@@ -93,13 +94,13 @@
       z-index: 90;
       pointer-events: none;
       opacity: 0;
-      background: radial-gradient(circle at center, rgba(220, 252, 255, 0.95) 0%, rgba(0, 229, 255, 0.78) 28%, rgba(5, 11, 24, 0.98) 72%);
+      background: radial-gradient(circle at center, rgba(220, 252, 255, 0.95) 0%, rgba(255, 182, 39, 0.78) 28%, rgba(5, 11, 24, 0.98) 72%);
       transform: scale(0.08);
       border-radius: 50%;
       transition: transform 0.45s var(--ease), opacity 0.35s ease, border-radius 0.45s ease;
     }
     .curtain.active { opacity: 1; transform: scale(2.5); border-radius: 0%; }
-    .curtain.dark { background: #02050c; transform: scale(1); border-radius: 0; }
+    .curtain.dark { background: #08060c; transform: scale(1); border-radius: 0; }
 
     .hidden { display: none !important; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
@@ -119,10 +120,10 @@
       right: 0;
       z-index: 40;
       padding: calc(10px + env(safe-area-inset-top, 0px)) 16px 10px;
-      background: rgba(4, 10, 22, 0.78);
+      background: rgba(18, 15, 25, 0.78);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(165, 243, 252, 0.14);
+      border-bottom: 1px solid rgba(246, 241, 232, 0.14);
     }
     .topbar-inner {
       max-width: 1200px;
@@ -138,7 +139,7 @@
       right: 0;
       bottom: 0;
       height: 2px;
-      background: rgba(165, 243, 252, 0.1);
+      background: rgba(246, 241, 232, 0.1);
     }
     .journey-fill {
       height: 100%;
@@ -165,8 +166,8 @@
       height: 28px;
       border-radius: 50%;
       border: 1.5px solid var(--cyan);
-      background: radial-gradient(circle at 35% 35%, rgba(0, 229, 255, 0.45), #050b18);
-      box-shadow: 0 0 16px rgba(0, 229, 255, 0.45);
+      background: radial-gradient(circle at 35% 35%, rgba(255, 182, 39, 0.45), #0e0b14);
+      box-shadow: 0 0 16px rgba(255, 182, 39, 0.45);
       flex-shrink: 0;
     }
     .brand-title { display: block; font-size: 0.74rem; font-weight: 700; letter-spacing: 1.6px; color: var(--pearl); white-space: nowrap; }
@@ -188,8 +189,8 @@
     .nav-pill:hover { color: var(--pearl); }
     .nav-pill.active {
       color: var(--pearl);
-      background: rgba(0, 229, 255, 0.14);
-      border-color: rgba(0, 229, 255, 0.45);
+      background: rgba(255, 182, 39, 0.14);
+      border-color: rgba(255, 182, 39, 0.45);
     }
 
     .top-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
@@ -197,7 +198,7 @@
       min-height: 40px;
       min-width: 40px;
       border: 1px solid var(--border);
-      background: rgba(8, 20, 38, 0.82);
+      background: rgba(30, 26, 40, 0.82);
       color: var(--pearl);
       border-radius: 999px;
       padding: 6px 11px;
@@ -232,7 +233,7 @@
       overflow-y: auto;
       margin-left: auto;
       z-index: 50;
-      background: rgba(5, 14, 30, 0.97);
+      background: rgba(22, 19, 30, 0.97);
       border: 1px solid var(--border);
       border-radius: 22px;
       padding: 14px;
@@ -244,7 +245,7 @@
       align-items: center;
       padding-bottom: 10px;
       margin-bottom: 10px;
-      border-bottom: 1px solid rgba(165, 243, 252, 0.14);
+      border-bottom: 1px solid rgba(246, 241, 232, 0.14);
       font-family: var(--font-mono);
       font-size: 0.7rem;
       letter-spacing: 1.5px;
@@ -268,8 +269,8 @@
       margin-bottom: 4px;
     }
     .drawer-item.active {
-      background: rgba(0, 229, 255, 0.14);
-      border-color: rgba(0, 229, 255, 0.45);
+      background: rgba(255, 182, 39, 0.14);
+      border-color: rgba(255, 182, 39, 0.45);
       color: var(--pearl);
     }
 
@@ -296,14 +297,14 @@
       background: var(--card);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.68), 0 1px 0 rgba(255, 255, 255, 0.12) inset, 0 0 48px rgba(0, 229, 255, 0.08);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.68), 0 1px 0 rgba(255, 255, 255, 0.12) inset, 0 0 48px rgba(255, 182, 39, 0.08);
       position: relative;
       overflow: hidden;
       animation: fadeUp 0.5s var(--ease);
     }
     .card.gold-theme {
       border-color: var(--border-gold);
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 54px rgba(255, 211, 106, 0.14);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 54px rgba(255, 182, 39, 0.14);
     }
 
     @keyframes fadeUp {
@@ -323,12 +324,11 @@
       font-family: var(--font-mono);
       font-size: 0.66rem;
       letter-spacing: 1.6px;
-      text-transform: uppercase;
       color: var(--cyan);
       padding: 4px 10px;
       border-radius: 999px;
-      border: 1px solid rgba(0, 229, 255, 0.3);
-      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(255, 182, 39, 0.3);
+      background: rgba(255, 182, 39, 0.08);
     }
 
     .eyebrow {
@@ -336,7 +336,6 @@
       font-family: var(--font-mono);
       font-size: 0.7rem;
       letter-spacing: 2px;
-      text-transform: uppercase;
       color: var(--icy);
       margin-bottom: 8px;
     }
@@ -354,7 +353,7 @@
       filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.5));
     }
     .gold-title {
-      background: linear-gradient(180deg, #fff9e6 0%, #ffd36a 52%, #f59e0b 100%);
+      background: linear-gradient(180deg, #fff9e6 0%, #ffb627 52%, #ffb627 100%);
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -379,11 +378,10 @@
       font-size: 0.84rem;
       font-weight: 700;
       letter-spacing: 0.9px;
-      text-transform: uppercase;
       cursor: pointer;
-      background: linear-gradient(135deg, #f0fcff 0%, #7deeff 46%, #00d4f5 100%);
+      background: linear-gradient(135deg, #fff1f5 0%, #ffb627 46%, #ffb627 100%);
       color: #030914;
-      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35) inset, 0 10px 28px rgba(0, 229, 255, 0.28);
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35) inset, 0 10px 28px rgba(255, 182, 39, 0.28);
       transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
       font-family: inherit;
       text-decoration: none;
@@ -392,21 +390,21 @@
       justify-content: center;
       gap: 8px;
     }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(0, 229, 255, 0.42); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(255, 182, 39, 0.42); }
     .btn:active { transform: translateY(0) scale(0.985); }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
 
     .btn-gold {
-      background: linear-gradient(135deg, #fff3c4 0%, #ffd36a 50%, #f59e0b 100%);
-      box-shadow: 0 10px 28px rgba(255, 211, 106, 0.32);
+      background: linear-gradient(135deg, #ffb627 0%, #ffb627 50%, #ffb627 100%);
+      box-shadow: 0 10px 28px rgba(255, 182, 39, 0.32);
     }
     .btn-ghost {
-      background: rgba(8, 20, 38, 0.78);
+      background: rgba(30, 26, 40, 0.78);
       color: var(--chrome);
       border: 1px solid var(--border);
       box-shadow: none;
     }
-    .btn-ghost:hover { border-color: var(--cyan); color: var(--pearl); box-shadow: 0 6px 20px rgba(0, 229, 255, 0.16); }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--pearl); box-shadow: 0 6px 20px rgba(255, 182, 39, 0.16); }
     .btn-danger {
       background: rgba(127, 29, 29, 0.55);
       color: #fecaca;
@@ -433,7 +431,7 @@
     .section-nav-footer {
       margin-top: 22px;
       padding-top: 14px;
-      border-top: 1px solid rgba(165, 243, 252, 0.12);
+      border-top: 1px solid rgba(246, 241, 232, 0.12);
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -457,19 +455,19 @@
       inset: 0;
       border: 3px solid rgba(220, 230, 241, 0.55);
       border-top-color: var(--cyan);
-      box-shadow: 0 0 32px rgba(0, 229, 255, 0.4), inset 0 0 24px rgba(0, 229, 255, 0.22);
+      box-shadow: 0 0 32px rgba(255, 182, 39, 0.4), inset 0 0 24px rgba(255, 182, 39, 0.22);
       animation: spin 10s linear infinite;
     }
     .p-r2 {
       inset: 14px;
-      border: 1.5px dashed rgba(165, 243, 252, 0.6);
+      border: 1.5px dashed rgba(246, 241, 232, 0.6);
       animation: spinRev 8s linear infinite;
     }
     .p-r3 {
       inset: 30px;
       border: 2px solid var(--cyan);
-      background: radial-gradient(circle at 38% 35%, rgba(0, 229, 255, 0.5), rgba(8, 20, 38, 0.92) 72%);
-      box-shadow: 0 0 40px rgba(0, 229, 255, 0.35), inset 0 0 26px rgba(0, 229, 255, 0.38);
+      background: radial-gradient(circle at 38% 35%, rgba(255, 182, 39, 0.5), rgba(30, 26, 40, 0.92) 72%);
+      box-shadow: 0 0 40px rgba(255, 182, 39, 0.35), inset 0 0 26px rgba(255, 182, 39, 0.38);
       display: grid;
       place-items: center;
       font-weight: 700;
@@ -478,10 +476,10 @@
       color: var(--pearl);
       text-shadow: 0 0 18px var(--cyan);
     }
-    .orb-purple .p-r1 { border-top-color: var(--violet); box-shadow: 0 0 32px rgba(167, 139, 250, 0.45); }
+    .orb-purple .p-r1 { border-top-color: var(--violet); box-shadow: 0 0 32px rgba(255, 182, 39, 0.45); }
     .orb-purple .p-r3 {
       border-color: var(--violet);
-      background: radial-gradient(circle at 35% 32%, rgba(167, 139, 250, 0.55), rgba(0, 229, 255, 0.28) 55%, rgba(8, 20, 38, 0.94) 85%);
+      background: radial-gradient(circle at 35% 32%, rgba(255, 182, 39, 0.55), rgba(255, 182, 39, 0.28) 55%, rgba(30, 26, 40, 0.94) 85%);
     }
     @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes spinRev { to { transform: rotate(-360deg); } }
@@ -499,8 +497,8 @@
     .cd-cell {
       padding: 12px 6px;
       border-radius: 16px;
-      background: rgba(4, 11, 24, 0.78);
-      border: 1px solid rgba(165, 243, 252, 0.2);
+      background: rgba(14, 12, 20, 0.78);
+      border: 1px solid rgba(246, 241, 232, 0.2);
       text-align: center;
     }
     .cd-num {
@@ -511,15 +509,15 @@
       color: var(--pearl);
       font-variant-numeric: tabular-nums;
     }
-    .cd-sec { color: var(--cyan); text-shadow: 0 0 14px rgba(0, 229, 255, 0.55); }
-    .cd-lbl { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1.4px; text-transform: uppercase; color: var(--icy); opacity: 0.78; }
+    .cd-sec { color: var(--cyan); text-shadow: 0 0 14px rgba(255, 182, 39, 0.55); }
+    .cd-lbl { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1.4px; color: var(--icy); opacity: 0.78; }
 
-    .progress-track { height: 6px; border-radius: 999px; background: rgba(165, 243, 252, 0.14); overflow: hidden; margin: 10px 0 16px; }
+    .progress-track { height: 6px; border-radius: 999px; background: rgba(246, 241, 232, 0.14); overflow: hidden; margin: 10px 0 16px; }
     .progress-fill { height: 100%; background: linear-gradient(90deg, var(--icy), var(--cyan)); box-shadow: 0 0 14px var(--cyan); transition: width 0.35s var(--ease); }
 
     .panel-box {
-      background: rgba(4, 11, 24, 0.68);
-      border: 1px solid rgba(165, 243, 252, 0.2);
+      background: rgba(14, 12, 20, 0.68);
+      border: 1px solid rgba(246, 241, 232, 0.2);
       border-radius: 18px;
       padding: 16px;
       margin: 12px 0;
@@ -528,8 +526,8 @@
     /* Life Report */
     .report-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 10px; margin-top: 14px; }
     .metric {
-      background: rgba(4, 11, 24, 0.74);
-      border: 1px solid rgba(165, 243, 252, 0.2);
+      background: rgba(14, 12, 20, 0.74);
+      border: 1px solid rgba(246, 241, 232, 0.2);
       border-radius: 16px;
       padding: 14px;
       text-align: left;
@@ -538,7 +536,7 @@
       gap: 6px;
     }
     .metric-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .metric-label { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+    .metric-label { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 1px; color: var(--muted); }
     .metric-val { font-size: 1.25rem; font-weight: 700; color: var(--cyan); }
     .metric-val.warn { color: #fda4af; }
     .metric-bar { height: 4px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; }
@@ -547,33 +545,33 @@
 
     /* Form Controls */
     .field { text-align: left; margin-bottom: 12px; }
-    .field-label { display: block; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 1.2px; text-transform: uppercase; color: var(--icy); margin-bottom: 6px; }
+    .field-label { display: block; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 1.2px; color: var(--icy); margin-bottom: 6px; }
     .input, .textarea, .select {
       width: 100%;
       min-height: 44px;
       padding: 11px 14px;
       border-radius: 14px;
-      border: 1px solid rgba(165, 243, 252, 0.28);
-      background: rgba(3, 9, 20, 0.82);
+      border: 1px solid rgba(246, 241, 232, 0.28);
+      background: rgba(12, 10, 18, 0.82);
       color: var(--pearl);
       font-size: 0.96rem;
       font-family: inherit;
     }
     .textarea { min-height: 92px; resize: vertical; }
-    .input:focus, .textarea:focus, .select:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.16); outline: none; }
+    .input:focus, .textarea:focus, .select:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(255, 182, 39, 0.16); outline: none; }
 
     /* Wrapped Summary Card */
     .wrapped-card {
-      background: linear-gradient(145deg, #0b2447, #050b18 65%, #19123b);
-      border: 1.5px solid rgba(0, 229, 255, 0.45);
+      background: linear-gradient(145deg, #211b2d, #0e0b14 65%, #17131f);
+      border: 1.5px solid rgba(255, 182, 39, 0.45);
       border-radius: 22px;
       padding: 20px;
       text-align: left;
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55);
     }
-    .wrapped-item { padding: 8px 0; border-bottom: 1px solid rgba(165, 243, 252, 0.12); }
+    .wrapped-item { padding: 8px 0; border-bottom: 1px solid rgba(246, 241, 232, 0.12); }
     .wrapped-item:last-child { border-bottom: 0; }
-    .wrapped-q { font-family: var(--font-mono); font-size: 0.64rem; color: var(--icy); text-transform: uppercase; }
+    .wrapped-q { font-family: var(--font-mono); font-size: 0.64rem; color: var(--icy); }
     .wrapped-a { font-size: 0.95rem; color: var(--pearl); font-weight: 600; margin-top: 2px; }
     .check-pill {
       display: inline-flex;
@@ -582,7 +580,7 @@
       padding: 6px 10px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: rgba(4, 11, 24, 0.65);
+      background: rgba(14, 12, 20, 0.65);
       font-size: 0.74rem;
       cursor: pointer;
     }
@@ -593,9 +591,9 @@
       aspect-ratio: 1.55 / 1;
       margin: 16px auto;
       border-radius: 16px;
-      background: linear-gradient(145deg, #2b3c54, #121d2e);
+      background: linear-gradient(145deg, #3a3346, #1b1725);
       border: 1px solid rgba(220, 230, 241, 0.42);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 38px rgba(0, 229, 255, 0.2);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 38px rgba(255, 182, 39, 0.2);
       position: relative;
       cursor: pointer;
       display: grid;
@@ -607,7 +605,7 @@
       width: 68px;
       height: 68px;
       border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #f8fafc, #7deeff 35%, #163754 85%);
+      background: radial-gradient(circle at 30% 30%, #f8fafc, #ffb627 35%, #163754 85%);
       border: 2px solid rgba(255, 255, 255, 0.75);
       display: flex;
       flex-direction: column;
@@ -616,7 +614,7 @@
       color: #030914;
       font-weight: 800;
       font-size: 0.92rem;
-      box-shadow: 0 0 26px rgba(0, 229, 255, 0.55);
+      box-shadow: 0 0 26px rgba(255, 182, 39, 0.55);
     }
     .env-seal span { font-size: 0.55rem; letter-spacing: 1.4px; }
     .letter-text { white-space: pre-wrap; text-align: left; font-size: 0.96rem; line-height: 1.72; color: var(--pearl); min-height: 200px; margin: 0; font-family: inherit; }
@@ -636,9 +634,9 @@
       width: 130px;
       height: 105px;
       border-radius: 14px;
-      background: linear-gradient(145deg, #16375a, #081529);
+      background: linear-gradient(145deg, #3a3346, #17131f);
       border: 2px solid var(--cyan);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), 0 0 32px rgba(0, 229, 255, 0.28);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), 0 0 32px rgba(255, 182, 39, 0.28);
       position: relative;
     }
     .gift-ribbon-v { position: absolute; top: 0; bottom: 0; left: 50%; width: 18px; transform: translateX(-50%); background: linear-gradient(180deg, var(--icy), var(--cyan)); }
@@ -649,7 +647,7 @@
       right: -8px;
       height: 28px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #dce6f1, #38bdf8);
+      background: linear-gradient(135deg, #dce6f1, #ffb627);
       border: 1.5px solid #fff;
       transition: transform 0.6s var(--ease);
       transform-origin: left bottom;
@@ -659,14 +657,14 @@
     /* Countdown Ring & Giant Digits */
     .cd-ring-wrap { position: relative; width: 210px; height: 210px; margin: 12px auto; display: grid; place-items: center; }
     .cd-ring-svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-    .cd-ring-bg { fill: none; stroke: rgba(165, 243, 252, 0.14); stroke-width: 8; }
+    .cd-ring-bg { fill: none; stroke: rgba(246, 241, 232, 0.14); stroke-width: 8; }
     .cd-ring-fg { fill: none; stroke: var(--cyan); stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 0.3s linear; }
     .giant-10 {
       position: absolute;
       font-size: clamp(4.2rem, 16vw, 6.2rem);
       font-weight: 700;
       color: var(--cyan);
-      text-shadow: 0 0 36px rgba(0, 229, 255, 0.7);
+      text-shadow: 0 0 36px rgba(255, 182, 39, 0.7);
       animation: digitPop 0.45s var(--ease);
     }
     @keyframes digitPop { from { transform: scale(1.35); opacity: 0.3; } to { transform: scale(1); opacity: 1; } }
@@ -685,7 +683,7 @@
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
     }
 
-    .signature { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(165, 243, 252, 0.18); text-align: center; }
+    .signature { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(246, 241, 232, 0.18); text-align: center; }
     .sig-name { font-size: 1.15rem; font-weight: 700; letter-spacing: 3px; color: var(--gold); margin-top: 4px; }
 
     .toast {
@@ -696,7 +694,7 @@
       z-index: 95;
       padding: 10px 18px;
       border-radius: 999px;
-      background: rgba(5, 16, 32, 0.96);
+      background: rgba(22, 19, 30, 0.96);
       border: 1px solid var(--cyan);
       color: var(--pearl);
       font-family: var(--font-mono);
@@ -719,10 +717,60 @@
       .p-r1, .p-r2, .geo, .gift-stage, .card, .giant-10 { animation: none !important; }
       * { transition-duration: 0.01ms !important; }
     }
-  </style>
-</head>
-<body>
-  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  
+    .small, .section-chip, .eyebrow, .cd-lbl, .metric-label, .field-label { letter-spacing: 0; font-size: 0.82rem; }
+    h1 { line-height: 1.12; letter-spacing: 0; font-weight: 800; background: none; -webkit-text-fill-color: #fff6e9; color: #fff6e9; text-shadow: 0 3px 0 #8a5a00, 0 6px 0 #3d2800, 0 14px 28px rgba(0,0,0,.55); filter: none; }
+    h1.gold-title { -webkit-text-fill-color: #ffb627; text-shadow: 0 3px 0 #b86a00, 0 6px 0 #6d3300, 0 14px 28px rgba(0,0,0,.55); }
+    #sec-home .eyebrow, .geo-layer { display: none; }
+    #hero3d { display: block; width: 100%; height: clamp(170px, 38vw, 270px); touch-action: pan-y; cursor: grab; }
+    .btn:not(.btn-ghost):not(.btn-danger):not(.btn-wa) { background: linear-gradient(135deg, #ffb627, #ffb627 55%, #ffb627); color: #2a0d20; box-shadow: 0 5px 0 #a8431f, 0 14px 26px rgba(255,182,39,.3); }
+    .btn:not(.btn-ghost):not(.btn-danger):not(.btn-wa):active { transform: translateY(4px); box-shadow: 0 1px 0 #a8431f; }
+    .cd-cell { background: linear-gradient(180deg, #241f30, #17131f); box-shadow: 0 6px 0 #0d0522, 0 12px 20px rgba(0,0,0,.4); border-color: rgba(255,182,39,.35); }
+    .cd-sec { color: #ffb627; }
+    .card.flip-in { animation: flipIn .65s var(--ease); }
+    @keyframes flipIn { from { opacity: 0; transform: perspective(1200px) rotateY(-18deg) translateZ(-90px); } to { opacity: 1; transform: perspective(1200px); } }
+    .tilt { transition: transform .15s ease-out; }
+    @media (prefers-reduced-motion: reduce) { .card.flip-in { animation: none; } }
+
+    /* Premium layer: one accent, 1.25 type scale, 12-column grid */
+    :root { --a:#ffb627; --t-1:.8rem; --t0:1rem; --t1:1.25rem; --t2:1.563rem; --t3:1.953rem; --hero:clamp(2.75rem,6vw,4.77rem); --muted:rgba(246,241,232,.66); }
+    .wrap { width: min(92%, 1160px); justify-content: flex-start; }
+    .card { border-radius: 20px; padding: clamp(20px,4vw,56px); animation: none; border-color: rgba(246,241,232,.1); box-shadow: 0 40px 100px rgba(0,0,0,.55); }
+    h2 { font-size: var(--t3); line-height: 1.2; } h3 { font-size: var(--t1); }
+    p, .sub { font-size: var(--t0); max-width: 62ch; margin-inline: auto; }
+    .small, .eyebrow, .section-chip, .cd-lbl, .metric-label, .field-label, .metric-note { font-size: var(--t-1); }
+    h1 { font-size: var(--t3); text-shadow: none; }
+    h1.gold-title { color: var(--a); -webkit-text-fill-color: var(--a); text-shadow: none; font-size: var(--hero); }
+    .btn-wa { background: transparent; color: var(--pearl); border: 1px solid var(--border); box-shadow: none; }
+    .btn { text-transform: none; font-size: var(--t0); letter-spacing: 0; transition: translate .2s var(--ease), transform .15s, box-shadow .2s; }
+    .btn .ripple { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: currentColor; opacity: .35; pointer-events: none; animation: ripple .6s ease-out forwards; }
+    @keyframes ripple { to { transform: scale(26); opacity: 0; } }
+    .nav-pill, .drawer-item { transition: color .2s, background .2s, padding .2s; }
+    .drawer-item:hover { padding-left: 20px; }
+    .metric, .cd-cell { transition: translate .25s var(--ease), border-color .25s; }
+    .metric:hover, .cd-cell:hover { translate: 0 -4px; border-color: var(--a); }
+    .field:focus-within .field-label { color: var(--a); }
+    .reveal { animation: rise .7s var(--ease) backwards; animation-delay: calc(var(--i) * 80ms); }
+    @keyframes rise { from { opacity: 0; translate: 0 24px; } }
+    .outro { font-size: clamp(6rem,27vw,20rem); font-weight: 800; line-height: 1; text-align: center; color: transparent; -webkit-text-stroke: 1px rgba(255,182,39,.55); translate: 0 calc((1 - var(--end,0)) * 70px); opacity: calc(.15 + var(--end,0) * .85); user-select: none; }
+    #hero3d { height: clamp(240px, 44vw, 440px); }
+    @media (min-width: 900px) {
+      #sec-home, .gen-grid, .report-grid { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: 24px; }
+      #sec-home { align-content: center; min-height: 58vh; }
+      #sec-home > * { grid-column: 8 / -1; text-align: left; margin-inline: 0; }
+      #sec-home > #hero3d { grid-column: 1 / 8; grid-row: 1 / span 6; align-self: center; }
+      #sec-home h1 { font-size: var(--hero); line-height: 1.05; }
+      #sec-home .actions { justify-content: flex-start; }
+      #sec-home .cd-row { width: 100%; }
+      .gen-grid > :first-child { grid-column: span 5; } .gen-grid > :last-child { grid-column: span 7; position: sticky; top: 90px; }
+      .report-grid > * { grid-column: span 3; }
+      section:not(#sec-home):not(#sec-generator):not(#sec-report) { width: calc(66.66% - 8px); margin-inline: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) { .reveal, .ripple { animation: none !important; } .outro { translate: none; opacity: 1; } }
+</style>
+<style>.__cwhr-sel{outline:1px solid hsl(40 70% 40%) !important;outline-offset:0;}html[data-cwhr-mode]:not(#__cwhr_),html[data-cwhr-mode] :not(#__cwhr_){cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'24'%20height%3D'24'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M12%20.5h0A11.5%2011.5%200%200%201%2023.5%2012v0A11.5%2011.5%200%200%201%2012%2023.5H2.5a2%202%200%200%201-2-2V12A11.5%2011.5%200%200%201%2012%20.5Z'%20fill%3D'%23fff'%20stroke%3D'rgba(0%2C0%2C0%2C0.22)'%20stroke-width%3D'1'%2F%3E%3C%2Fsvg%3E") 1 23, url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACjklEQVR4AbRWS2gaURR9TGpiFTUEWpKQkA+EruqizWcRSBRT/G8KKpXiyo0ra1fVNiDFLmypFUo3iht/iO4Uay1FGwtFECl1p6KWLly4CGqrSMTY+wRFQ7WhGYd7Zu697845b+7M8B6BJh+UxcXFG3a7XeTxeHQAC+C12+1+ZLPZhHgMbp8FjLWxAkaj8U48Hg8lEomfIpEoLBaLLTKZTAd4LJFI3kD8HsZ+xGKxoMFgYI9T+JvAtUAg8FylUn3hcDj8ra0t6vLyMmKxWIhCofSAfZyDMRqXy+Wr1eqvPp/vKYjMAEZsRMDpdN6MRCKf+Xz+8cbGBm2kckIAtXShUGgKh8Mnfr9/Ybh0IKDT6a4vLS19EggE+wwGY7jmUj6TyUTQyv35+fmP0MbBexkISKVS+97e3u1LsU0oAo67Go3G1i/pCZjN5t3Nzc0H/zPzPlH/ip8EWvbQYrHs4hwWmN3e3n62traGfZy7MtbX12fYbPYTIKIQOzs7C6urq/cgINVWVlaO4EtjEXq9nken06mksgMZtJthtVp5xNzcHBsEIEWu0Wg0RKVS2USz2WTigFx6hPCkMTfRarXgB6WQzd/j63Q6bdK+nB7j0KnRaCCCIMpTE4D2oEql8m1qAvV6/VSr1U5PIJvN+qFjv6fyBIVC4ZfD4XgJAmekC9RqNZROp1+FQqESCCDSBWCVO1EoFC8wOQZpAnjm0Wj0O/xX94H4HNAzotvtNnreFU6lUgllMplAMpnclcvlp8NURC6Xi8BLGc5N9NvtNqpWq6hcLqN8Pn8OLUkAMe/g4EAOG4WzizcTJpPpA6zFIpfL9Ra2I45/IRgM2lKp1LtisXjs9XpvHR4eHimVythF4n78BwAA//8r8OPFAAAABklEQVQDAPCY8Oae0TJxAAAAAElFTkSuQmCC") 1 23, default !important;}html[data-cwhr-mode][data-cwhr-composing]:not(#__cwhr_),html[data-cwhr-mode][data-cwhr-composing] :not(#__cwhr_){cursor:default !important;}html[data-cwhr-aim]:not(#__cwhr_),html[data-cwhr-aim] :not(#__cwhr_){cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'24'%20height%3D'24'%20viewBox%3D'0%200%2024%2024'%3E%3Cpath%20d%3D'M12%20.5h0A11.5%2011.5%200%200%201%2023.5%2012v0A11.5%2011.5%200%200%201%2012%2023.5H2.5a2%202%200%200%201-2-2V12A11.5%2011.5%200%200%201%2012%20.5Z'%20fill%3D'%23fff'%20stroke%3D'rgba(0%2C0%2C0%2C0.22)'%20stroke-width%3D'1'%2F%3E%3C%2Fsvg%3E") 1 23, url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAACjklEQVR4AbRWS2gaURR9TGpiFTUEWpKQkA+EruqizWcRSBRT/G8KKpXiyo0ra1fVNiDFLmypFUo3iht/iO4Uay1FGwtFECl1p6KWLly4CGqrSMTY+wRFQ7WhGYd7Zu697845b+7M8B6BJh+UxcXFG3a7XeTxeHQAC+C12+1+ZLPZhHgMbp8FjLWxAkaj8U48Hg8lEomfIpEoLBaLLTKZTAd4LJFI3kD8HsZ+xGKxoMFgYI9T+JvAtUAg8FylUn3hcDj8ra0t6vLyMmKxWIhCofSAfZyDMRqXy+Wr1eqvPp/vKYjMAEZsRMDpdN6MRCKf+Xz+8cbGBm2kckIAtXShUGgKh8Mnfr9/Ybh0IKDT6a4vLS19EggE+wwGY7jmUj6TyUTQyv35+fmP0MbBexkISKVS+97e3u1LsU0oAo67Go3G1i/pCZjN5t3Nzc0H/zPzPlH/ip8EWvbQYrHs4hwWmN3e3n62traGfZy7MtbX12fYbPYTIKIQOzs7C6urq/cgINVWVlaO4EtjEXq9nken06mksgMZtJthtVp5xNzcHBsEIEWu0Wg0RKVS2USz2WTigFx6hPCkMTfRarXgB6WQzd/j63Q6bdK+nB7j0KnRaCCCIMpTE4D2oEql8m1qAvV6/VSr1U5PIJvN+qFjv6fyBIVC4ZfD4XgJAmekC9RqNZROp1+FQqESCCDSBWCVO1EoFC8wOQZpAnjm0Wj0O/xX94H4HNAzotvtNnreFU6lUgllMplAMpnclcvlp8NURC6Xi8BLGc5N9NvtNqpWq6hcLqN8Pn8OLUkAMe/g4EAOG4WzizcTJpPpA6zFIpfL9Ra2I45/IRgM2lKp1LtisXjs9XpvHR4eHimVythF4n78BwAA//8r8OPFAAAABklEQVQDAPCY8Oae0TJxAAAAAElFTkSuQmCC") 1 23, default !important;}</style></head>
+<body id="artifacts-component-root-html">
+  <canvas id="bgCanvas" aria-hidden="true" width="778" height="867"></canvas>
   <div class="geo-layer" aria-hidden="true">
     <div class="geo g1"></div>
     <div class="geo g2"></div>
@@ -741,7 +789,7 @@
         </span>
       </button>
 
-      <nav class="nav-pills" id="navPills" aria-label="Primary navigation"></nav>
+      <nav class="nav-pills" id="navPills" aria-label="Primary navigation"><button class="nav-pill active" onclick="go('/')">Home</button><button class="nav-pill " onclick="go('/portal')">Time Portal</button><button class="nav-pill " onclick="go('/report')">Life Report</button><button class="nav-pill " onclick="go('/wrapped')">2026 Wrapped</button><button class="nav-pill " onclick="go('/lab')">Future Lab</button><button class="nav-pill " onclick="go('/letter')">Future Letter</button><button class="nav-pill " onclick="go('/gift')">Surprise Gift</button><button class="nav-pill " onclick="go('/capsule')">Time Capsule</button><button class="nav-pill " onclick="go('/countdown')">Countdown</button><button class="nav-pill " onclick="go('/celebration')">Celebration</button><button class="nav-pill " onclick="go('/generator')">Card Studio</button></nav>
 
       <div class="top-controls">
         <label for="langSelect" class="sr-only">Language</label>
@@ -754,11 +802,11 @@
         <button id="menuBtn" class="ctrl-btn" onclick="toggleDrawer()" aria-label="Open menu" aria-expanded="false">☰</button>
       </div>
     </div>
-    <div class="journey-line" aria-hidden="true"><div id="journeyFill" class="journey-fill"></div></div>
+    <div class="journey-line" aria-hidden="true"><div id="journeyFill" class="journey-fill" style="width: 9.09091%;"></div></div>
   </header>
 
   <div id="drawerBackdrop" class="drawer-backdrop hidden" onclick="closeDrawer()"></div>
-  <aside id="drawer" class="drawer hidden" aria-label="Section menu"></aside>
+  <aside id="drawer" class="drawer hidden" aria-label="Section menu"><div class="drawer-head"><span>NAVIGATION · 11 EXPERIENCES</span><button class="ctrl-btn" style="min-height:34px;padding:4px 10px;" onclick="closeDrawer()" aria-label="Close menu">✕</button></div><button class="drawer-item active" onclick="go('/')"><span>01 · Home</span><span>→</span></button><button class="drawer-item " onclick="go('/portal')"><span>02 · Time Portal</span><span>→</span></button><button class="drawer-item " onclick="go('/report')"><span>03 · Life Report</span><span>→</span></button><button class="drawer-item " onclick="go('/wrapped')"><span>04 · 2026 Wrapped</span><span>→</span></button><button class="drawer-item " onclick="go('/lab')"><span>05 · Future Lab</span><span>→</span></button><button class="drawer-item " onclick="go('/letter')"><span>06 · Future Letter</span><span>→</span></button><button class="drawer-item " onclick="go('/gift')"><span>07 · Surprise Gift</span><span>→</span></button><button class="drawer-item " onclick="go('/capsule')"><span>08 · Time Capsule</span><span>→</span></button><button class="drawer-item " onclick="go('/countdown')"><span>09 · Countdown</span><span>→</span></button><button class="drawer-item " onclick="go('/celebration')"><span>10 · Celebration</span><span>→</span></button><button class="drawer-item " onclick="go('/generator')"><span>11 · Card Studio</span><span>→</span></button></aside>
 
   <!-- MAIN STAGE -->
   <div class="wrap">
@@ -769,88 +817,146 @@
       </div>
 
       <!-- 1. HOME -->
-      <section id="sec-home">
-        <div class="eyebrow">NEW YEAR WISHES · BY DAKSH PRAJAPATI</div>
-        <div class="portal-ring-box">
-          <div class="p-ring p-r1"></div>
-          <div class="p-ring p-r2"></div>
-          <div class="p-ring p-r3">2027</div>
-        </div>
-        <h1 id="homeHeadline">THE FUTURE<br />STARTS NOW.</h1>
-        <p id="homeSub" class="sub">One year ends. A new story begins.</p>
-        <div id="homeCountdown" class="cd-row" aria-live="polite"></div>
-        <p id="homeTz" class="small"></p>
-        <div class="actions">
-          <button class="btn btn-primary-mobile" id="homeCta" onclick="enterPortalSequence()">ENTER THE FUTURE →</button>
+      <section id="sec-home" class="">
+        <div class="eyebrow reveal" style="--i: 0;">NEW YEAR WISHES · BY DAKSH PRAJAPATI</div>
+        <canvas id="hero3d" role="img" aria-label="2027 in three-dimensional points of light. " class="reveal" width="629" height="343" style="--i: 1;"></canvas>
+        <h1 id="homeHeadline" class="reveal" style="--i: 2;">THE FUTURE<br>STARTS NOW.</h1>
+        <p id="homeSub" class="sub reveal" style="--i: 3;">One year ends. A new story begins.</p>
+        <div id="homeCountdown" class="cd-row reveal" aria-live="polite" style="--i: 4;">
+          <div class="cd-cell"><span class="cd-num">02</span><span class="cd-lbl">Days</span></div>
+          <div class="cd-cell"><span class="cd-num">09</span><span class="cd-lbl">Hrs</span></div>
+          <div class="cd-cell"><span class="cd-num">20</span><span class="cd-lbl">Min</span></div>
+          <div class="cd-cell"><span class="cd-num cd-sec">51</span><span class="cd-lbl">Sec</span></div></div>
+        <p id="homeTz" class="small reveal" style="--i: 5;">REAL NEW YEAR COUNTDOWN (JAN 1, 2027) · Asia/Calcutta</p>
+        <div class="actions reveal" style="--i: 6;">
+          <button class="btn btn-primary-mobile" id="homeCta" onclick="enterPortalSequence()" style="">ENTER THE FUTURE →</button>
         </div>
       </section>
 
       <!-- 2. TIME TRAVEL PORTAL -->
       <section id="sec-portal" class="hidden">
-        <div class="eyebrow" id="portalEyebrow">TIME TRAVEL PORTAL · 2026 → 2027</div>
-        <div id="portalBoot">
+        <div class="eyebrow reveal" id="portalEyebrow" style="--i: 0;">TIME TRAVEL PORTAL · 2026 → 2027</div>
+        <div id="portalBoot" class="reveal hidden" style="--i: 1;">
           <div class="portal-ring-box">
             <div class="p-ring p-r1"></div>
             <div class="p-ring p-r2"></div>
-            <div class="p-ring p-r3" id="portalPct">0%</div>
+            <div class="p-ring p-r3" id="portalPct">100%</div>
           </div>
-          <p id="portalMsg" class="sub">INITIALIZING TEMPORAL ENGINE</p>
-          <div class="progress-track"><div id="portalBootBar" class="progress-fill" style="width:0%"></div></div>
+          <p id="portalMsg" class="sub">PORTAL READY</p>
+          <div class="progress-track"><div id="portalBootBar" class="progress-fill" style="width: 100%;"></div></div>
         </div>
-        <div id="portalChapters" class="hidden">
-          <div class="progress-track"><div id="ttBar" class="progress-fill" style="width:16%"></div></div>
-          <div id="ttPanel" class="panel-box"></div>
-          <div class="actions" id="ttActions"></div>
+        <div id="portalChapters" class="reveal" style="--i: 2;">
+          <div class="progress-track"><div id="ttBar" class="progress-fill" style="width: 100%;"></div></div>
+          <div id="ttPanel" class="panel-box"><div class="eyebrow">PORTAL READY · 2027</div><h2>READY FOR YOUR 2026 LIFE REPORT?</h2><p>Step into the holographic diagnostic scanner.</p></div>
+          <div class="actions" id="ttActions">
+          <button class="btn btn-ghost" onclick="ttDone=false;renderChapters()">← CHAPTERS</button>
+          <button class="btn" onclick="go('/report')" style="">OPEN 2026 LIFE REPORT →</button></div>
         </div>
       </section>
 
       <!-- 3. 2026 LIFE REPORT -->
       <section id="sec-report" class="hidden">
-        <div class="eyebrow" id="repEyebrow">2026 LIFE REPORT · HOLOGRAPHIC SCANNER</div>
-        <h2 id="repTitle">YOUR 2026 LIFE REPORT</h2>
-        <p id="repDisclaimer" class="small">Fictional &amp; humorous results for entertainment only — zero private visitor data is analyzed.</p>
-        <div id="scanBox" class="panel-box">
+        <div class="eyebrow reveal" id="repEyebrow" style="--i: 0;">2026 LIFE REPORT · HOLOGRAPHIC SCANNER</div>
+        <h2 id="repTitle" class="reveal" style="--i: 1;">YOUR 2026 LIFE REPORT</h2>
+        <p id="repDisclaimer" class="small reveal" style="--i: 2;">Fictional &amp; humorous results for entertainment only — zero private visitor data is analyzed.</p>
+        <div id="scanBox" class="panel-box reveal hidden" style="--i: 3;">
           <div class="portal-ring-box" style="width:140px;height:140px;">
             <div class="p-ring p-r1"></div>
-            <div class="p-ring p-r3" id="scanPct" style="inset:20px;font-size:1.35rem;">0%</div>
+            <div class="p-ring p-r3" id="scanPct" style="inset:20px;font-size:1.35rem;">100%</div>
           </div>
           <p id="scanLog" class="sub">SCANNING 2026 TIMELINE...</p>
-          <div class="progress-track"><div id="scanBar" class="progress-fill" style="width:0%"></div></div>
+          <div class="progress-track"><div id="scanBar" class="progress-fill" style="width: 100%;"></div></div>
         </div>
-        <div id="reportBox" class="hidden">
-          <div id="reportGrid" class="report-grid"></div>
+        <div id="reportBox" class="reveal" style="--i: 4;">
+          <div id="reportGrid" class="report-grid">
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Happiness Level</span><span class="metric-val ">94%</span></div>
+              <div class="metric-bar"><span style="width:94%"></span></div>
+              <p class="metric-note">Smiled through chaos like a pro.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Main Character Energy</span><span class="metric-val ">100%</span></div>
+              <div class="metric-bar"><span style="width:100%"></span></div>
+              <p class="metric-note">Dramatic soundtrack played in your head daily.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Plot Twists Survived</span><span class="metric-val ">17 / 17</span></div>
+              <div class="metric-bar"><span style="width:92%"></span></div>
+              <p class="metric-note">Zero skips, full resilience unlocked.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Dream Potential</span><span class="metric-val ">UNLIMITED</span></div>
+              <div class="metric-bar"><span style="width:98%"></span></div>
+              <p class="metric-note">Ready for 2027 launch.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Procrastination Power</span><span class="metric-val warn">999%</span></div>
+              <div class="metric-bar"><span style="width:100%"></span></div>
+              <p class="metric-note">Peak productivity occurred 10 mins before deadlines.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Creativity Level</span><span class="metric-val ">88%</span></div>
+              <div class="metric-bar"><span style="width:88%"></span></div>
+              <p class="metric-note">Best ideas arrived at 2:14 AM.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Unexpected Adventures</span><span class="metric-val warn">TOO MANY</span></div>
+              <div class="metric-bar"><span style="width:85%"></span></div>
+              <p class="metric-note">Character development delivered uninvited.</p>
+            </div>
+            <div class="metric">
+              <div class="metric-head"><span class="metric-label">Positive Energy</span><span class="metric-val ">CHARGING...</span></div>
+              <div class="metric-bar"><span style="width:82%"></span></div>
+              <p class="metric-note">2027 battery warming up at full voltage.</p>
+            </div></div>
           <div class="actions">
             <button class="btn btn-ghost" onclick="startScan(true)" id="repRescanBtn">RE-SCAN</button>
-            <button class="btn btn-ghost" onclick="copyReport()" id="repCopyBtn">COPY REPORT</button>
-            <button class="btn" onclick="go('/wrapped')" id="repNextBtn">CONTINUE TO 2026 WRAPPED →</button>
+            <button class="btn btn-ghost" onclick="copyReport()" id="repCopyBtn" style="">COPY REPORT</button>
+            <button class="btn" onclick="go('/wrapped')" id="repNextBtn" style="">CONTINUE TO 2026 WRAPPED →</button>
           </div>
         </div>
       </section>
 
       <!-- 4. 2026 WRAPPED -->
       <section id="sec-wrapped" class="hidden">
-        <div class="eyebrow" id="wrTag">2026 WRAPPED · 01 / 08</div>
-        <div class="progress-track"><div id="wrBar" class="progress-fill" style="width:12%"></div></div>
-        <div id="wrContent"></div>
-        <div class="actions" id="wrActions"></div>
+        <div class="eyebrow reveal" id="wrTag" style="--i: 0;">MY 2026 WRAPPED · SUMMARY CARD</div>
+        <div class="progress-track reveal" style="--i: 1;"><div id="wrBar" class="progress-fill" style="width: 100%;"></div></div>
+        <div id="wrContent" class="reveal" style="--i: 2;">
+          <div class="panel-box" style="text-align:left;">
+            <div class="small" style="margin-bottom:8px;">CHOOSE ANSWERS TO SHOW ON CARD:</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              <label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['memory']=this.checked;renderWrapped()"><span>Best memory of 2026</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['achievement']=this.checked;renderWrapped()"><span>Biggest achievement</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['favorite']=this.checked;renderWrapped()"><span>Favorite moment</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['learned']=this.checked;renderWrapped()"><span>Something learned</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['leave']=this.checked;renderWrapped()"><span>Something to leave behind</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['dream']=this.checked;renderWrapped()"><span>Biggest dream for 2027</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['word']=this.checked;renderWrapped()"><span>A word describing 2026</span></label><label class="check-pill"><input type="checkbox" checked="" onchange="wrInclude['wish']=this.checked;renderWrapped()"><span>A wish for 2027</span></label>
+            </div>
+          </div>
+          <div class="wrapped-card">
+            <div class="eyebrow" style="text-align:left;">✦ MY 2026 WRAPPED ✦</div>
+            <p class="sub">No answers selected yet — add your memories or enjoy 2027!</p>
+            <div style="margin-top:14px;font-weight:700;color:var(--gold);letter-spacing:2px;">HELLO, 2027! · BY DAKSH PRAJAPATI</div>
+          </div></div>
+        <div class="actions reveal" id="wrActions" style="--i: 3;">
+          <button class="btn" onclick="downloadWrappedPng()">DOWNLOAD PNG</button>
+          <button class="btn btn-ghost" onclick="copyWrapped()" style="">COPY SUMMARY</button>
+          <button class="btn btn-ghost" onclick="shareWrapped()">SHARE</button>
+          <button class="btn btn-ghost" onclick="wrIdx=0;renderWrapped()">EDIT ANSWERS</button>
+          <button class="btn btn-danger" onclick="clearWrapped()">CLEAR SAVED</button></div>
       </section>
 
       <!-- 5. FUTURE PREDICTION LAB -->
       <section id="sec-lab" class="hidden">
-        <div class="eyebrow" id="labEyebrow">FUTURE PREDICTION LAB · 2027</div>
-        <div class="portal-ring-box orb-purple" style="width:155px;height:155px;">
+        <div class="eyebrow reveal" id="labEyebrow" style="--i: 0;">FUTURE PREDICTION LAB · 2027</div>
+        <div class="portal-ring-box orb-purple reveal" style="width: 155px; height: 155px; --i: 1;">
           <div class="p-ring p-r1"></div>
           <div class="p-ring p-r2"></div>
           <div class="p-ring p-r3" style="font-size:1.8rem;">🔮</div>
         </div>
-        <h2 id="labTitle">WHAT DOES 2027 HAVE PLANNED FOR YOU?</h2>
-        <p id="labDisclaimer" class="small">Playful fictional entertainment — not a genuine forecast.</p>
-        <div class="panel-box">
-          <div id="predCat" class="small" style="color:var(--cyan);letter-spacing:1.5px;">READY TO DECODE</div>
-          <p id="predText" style="font-size:1.12rem;font-weight:600;color:var(--pearl);margin-top:8px;"></p>
+        <h2 id="labTitle" class="reveal" style="--i: 2;">WHAT DOES 2027 HAVE PLANNED FOR YOU?</h2>
+        <p id="labDisclaimer" class="small reveal" style="--i: 3;">Playful fictional entertainment — not a genuine forecast.</p>
+        <div class="panel-box reveal" style="--i: 4;">
+          <div id="predCat" class="small" style="color:var(--cyan);letter-spacing:1.5px;">CATEGORY · SUCCESS</div>
+          <p id="predText" style="font-size:1.12rem;font-weight:600;color:var(--pearl);margin-top:8px;">Your quiet hard work is about to get its well-earned spotlight.</p>
         </div>
-        <div class="actions">
-          <button class="btn btn-primary-mobile" id="predBtn" onclick="nextPrediction()">GENERATE MY FUTURE</button>
+        <div class="actions reveal" style="--i: 5;">
+          <button class="btn btn-primary-mobile" id="predBtn" onclick="nextPrediction()" style="">GENERATE ANOTHER</button>
           <button class="btn btn-ghost" onclick="copyPrediction()" id="predCopyBtn">COPY</button>
           <button class="btn btn-ghost" onclick="sharePrediction()" id="predShareBtn">SHARE</button>
         </div>
@@ -858,15 +964,15 @@
 
       <!-- 6. FUTURE SELF LETTER -->
       <section id="sec-letter" class="hidden">
-        <div class="eyebrow" id="letEyebrow">TRANSMISSION · DECEMBER 2027</div>
-        <h2 id="letTitle">A MESSAGE FROM YOUR FUTURE SELF</h2>
-        <div id="envClosed">
-          <div class="envelope" onclick="openEnvelope()" onkeydown="if(event.key==='Enter'||event.key===' ')openEnvelope()" role="button" tabindex="0" aria-label="Open metallic envelope">
+        <div class="eyebrow reveal" id="letEyebrow" style="--i: 0;">TRANSMISSION · DECEMBER 2027</div>
+        <h2 id="letTitle" class="reveal" style="--i: 1;">A MESSAGE FROM YOUR FUTURE SELF</h2>
+        <div id="envClosed" class="reveal" style="--i: 2;">
+          <div class="envelope tilt" onclick="openEnvelope()" onkeydown="if(event.key==='Enter'||event.key===' ')openEnvelope()" role="button" tabindex="0" aria-label="Open metallic envelope">
             <div class="env-seal">2027<span>DEC</span></div>
           </div>
           <p id="letTapHint" class="small">Tap the seal to open your letter</p>
         </div>
-        <div id="envOpen" class="hidden">
+        <div id="envOpen" class="hidden reveal" style="--i: 3;">
           <div class="panel-box">
             <pre id="letterTyped" class="letter-text"></pre>
           </div>
@@ -881,34 +987,34 @@
 
       <!-- 7. SURPRISE GIFT BOX -->
       <section id="sec-gift" class="hidden">
-        <div class="eyebrow" id="gfEyebrow">INTERACTIVE SURPRISE GIFT</div>
-        <h2 id="gfTitle">OPEN YOUR 2027 GIFT</h2>
-        <div id="giftStage" class="gift-stage" onclick="openGift()" onkeydown="if(event.key==='Enter'||event.key===' ')openGift()" role="button" tabindex="0" aria-label="Open 2027 surprise gift box">
-          <div class="gift-box">
+        <div class="eyebrow reveal" id="gfEyebrow" style="--i: 0;">INTERACTIVE SURPRISE GIFT</div>
+        <h2 id="gfTitle" class="reveal" style="--i: 1;">OPEN YOUR 2027 GIFT</h2>
+        <div id="giftStage" class="gift-stage reveal opened" onclick="openGift()" onkeydown="if(event.key==='Enter'||event.key===' ')openGift()" role="button" tabindex="0" aria-label="Open 2027 surprise gift box" style="--i: 2;">
+          <div class="gift-box tilt" style="">
             <div class="gift-ribbon-v"></div>
             <div class="gift-lid"></div>
           </div>
         </div>
-        <div id="giftReveal" class="panel-box hidden" aria-live="polite">
+        <div id="giftReveal" class="panel-box reveal" aria-live="polite" style="--i: 3;">
           <div id="giftBadge" style="font-weight:700;color:var(--cyan);letter-spacing:1px;">YOU UNLOCKED A NEW YEAR GIFT!</div>
-          <p id="giftMsg" style="font-size:1.05rem;color:var(--pearl);margin-top:8px;"></p>
+          <p id="giftMsg" style="font-size:1.05rem;color:var(--pearl);margin-top:8px;">Your 2027 bonus: 365 new opportunities, unlimited dreams, and a fresh start!</p>
         </div>
-        <div class="actions">
-          <button class="btn btn-primary-mobile" id="giftBtn" onclick="openGift()">OPEN GIFT</button>
-          <button class="btn btn-ghost hidden" id="giftCopyBtn" onclick="copyGift()">COPY WISH</button>
-          <button class="btn btn-ghost hidden" id="giftShareBtn" onclick="shareGift()">SHARE</button>
+        <div class="actions reveal" style="--i: 4;">
+          <button class="btn btn-primary-mobile" id="giftBtn" onclick="openGift()" style="">OPEN ANOTHER GIFT</button>
+          <button class="btn btn-ghost" id="giftCopyBtn" onclick="copyGift()" style="">COPY WISH</button>
+          <button class="btn btn-ghost" id="giftShareBtn" onclick="shareGift()" style="">SHARE</button>
         </div>
       </section>
 
       <!-- 9. RESOLUTION TIME CAPSULE -->
       <section id="sec-capsule" class="hidden">
-        <div class="eyebrow" id="capEyebrow">2027 RESOLUTION TIME CAPSULE</div>
-        <h2 id="capTitle">SEAL YOUR 2027 GOAL</h2>
-        <p id="capPrivacy" class="small">Saved only in this browser (localStorage). Clearing browser data will remove it.</p>
-        <div id="capForm">
+        <div class="eyebrow reveal" id="capEyebrow" style="--i: 0;">2027 RESOLUTION TIME CAPSULE</div>
+        <h2 id="capTitle" class="reveal" style="--i: 1;">SEAL YOUR 2027 GOAL</h2>
+        <p id="capPrivacy" class="small reveal" style="--i: 2;">Saved only in this browser (localStorage). Clearing browser data will remove it.</p>
+        <div id="capForm" class="reveal" style="--i: 3;">
           <div class="field">
             <label for="capGoalInput" class="field-label" id="capGoalLbl">Your 2027 Goal</label>
-            <input id="capGoalInput" class="input" maxlength="140" placeholder="e.g., Master a new skill and stay consistent" />
+            <input id="capGoalInput" class="input" maxlength="140" placeholder="e.g., Master a new skill and stay consistent">
           </div>
           <div class="field">
             <label for="capMsgInput" class="field-label" id="capMsgLbl">Message to Future Self</label>
@@ -918,7 +1024,7 @@
             <button class="btn btn-primary-mobile" onclick="sealCapsule()" id="capSealBtn">SEAL CAPSULE</button>
           </div>
         </div>
-        <div id="capSaved" class="hidden">
+        <div id="capSaved" class="hidden reveal" style="--i: 4;">
           <div class="panel-box" style="text-align:left;border-color:var(--cyan);">
             <div class="small" style="color:var(--cyan);" id="capSavedAt">CAPSULE SEALED LOCALLY</div>
             <h3 style="text-align:left;margin:8px 0 4px;color:var(--gold);" id="capSavedGoal"></h3>
@@ -933,26 +1039,30 @@
 
       <!-- 10. FINAL COUNTDOWN -->
       <section id="sec-countdown" class="hidden">
-        <div class="eyebrow" id="cdEyebrow">THE FINAL MOMENTS BEFORE 2027</div>
-        <h1 id="cdTitle">SAY GOODBYE<br />TO 2026.</h1>
-        <p id="cdSub" class="sub">Choose between the real local clock and the 10-second celebration preview.</p>
+        <div class="eyebrow reveal" id="cdEyebrow" style="--i: 0;">THE FINAL MOMENTS BEFORE 2027</div>
+        <h1 id="cdTitle" class="reveal" style="--i: 1;">SAY GOODBYE<br>TO 2026.</h1>
+        <p id="cdSub" class="sub reveal" style="--i: 2;">Choose between the real local clock and the 10-second celebration preview.</p>
 
-        <div class="actions" style="margin-top:10px;">
-          <button class="btn btn-ghost" id="cdModeRealBtn" onclick="setCountdownMode('real')">REAL NEW YEAR COUNTDOWN</button>
-          <button class="btn" id="cdModePreviewBtn" onclick="setCountdownMode('preview')">10-SECOND PREVIEW</button>
+        <div class="actions reveal" style="margin-top: 10px; --i: 3;">
+          <button class="btn" id="cdModeRealBtn" onclick="setCountdownMode('real')">REAL NEW YEAR COUNTDOWN</button>
+          <button class="btn btn-ghost" id="cdModePreviewBtn" onclick="setCountdownMode('preview')">10-SECOND PREVIEW</button>
         </div>
 
-        <div id="cdRealBox" class="panel-box">
-          <div id="cdRealRow" class="cd-row"></div>
-          <p id="cdRealTz" class="small"></p>
+        <div id="cdRealBox" class="panel-box reveal" style="--i: 4;">
+          <div id="cdRealRow" class="cd-row">
+          <div class="cd-cell"><span class="cd-num">02</span><span class="cd-lbl">Days</span></div>
+          <div class="cd-cell"><span class="cd-num">09</span><span class="cd-lbl">Hrs</span></div>
+          <div class="cd-cell"><span class="cd-num">20</span><span class="cd-lbl">Min</span></div>
+          <div class="cd-cell"><span class="cd-num cd-sec">51</span><span class="cd-lbl">Sec</span></div></div>
+          <p id="cdRealTz" class="small">REAL NEW YEAR COUNTDOWN (JAN 1, 2027) · Asia/Calcutta</p>
         </div>
 
-        <div id="cdPreviewBox" class="hidden">
+        <div id="cdPreviewBox" class="hidden reveal" style="--i: 5;">
           <p class="small" style="color:var(--cyan);" id="cdPreviewBadge">10-SECOND CELEBRATION PREVIEW · NOT ACTUAL MIDNIGHT</p>
           <div class="cd-ring-wrap">
             <svg class="cd-ring-svg" viewBox="0 0 120 120" aria-hidden="true">
-              <circle class="cd-ring-bg" cx="60" cy="60" r="52" />
-              <circle id="cdRingFg" class="cd-ring-fg" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="0" />
+              <circle class="cd-ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle id="cdRingFg" class="cd-ring-fg" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="0" style="stroke-dashoffset: 0;"></circle>
             </svg>
             <div id="cdGiant" class="giant-10">10</div>
           </div>
@@ -965,11 +1075,11 @@
 
       <!-- 11. GRAND 2027 CELEBRATION -->
       <section id="sec-celebration" class="hidden">
-        <div class="eyebrow" id="celEyebrow">GRAND FINALE · WELCOME TO 2027</div>
-        <div id="celIntroSeq" class="hidden">
+        <div class="eyebrow reveal" id="celEyebrow" style="--i: 0;">GRAND FINALE · WELCOME TO 2027</div>
+        <div id="celIntroSeq" class="hidden reveal" style="--i: 1;">
           <div id="celIntroDigit" class="giant-10" style="position:static;margin:30px auto;">3</div>
         </div>
-        <div id="celMain">
+        <div id="celMain" class="reveal" style="--i: 2;">
           <h1 class="gold-title">HAPPY NEW YEAR 2027!</h1>
           <h2 style="color:var(--icy);">નવા વર્ષની હાર્દિક શુભેચ્છાઓ! ❤️</h2>
           <p style="color:var(--icy);">આ નવું વર્ષ તમારા જીવનમાં સુખ, શાંતિ, સમૃદ્ધિ અને સફળતા લઈને આવે.</p>
@@ -977,14 +1087,14 @@
           <p id="celEngWish">May 2027 bring you happiness, good health, success, peace, and unforgettable moments.</p>
 
           <div class="actions">
-            <button class="btn btn-gold" onclick="fireworkSalute()" id="celSaluteBtn">🎆 FIREWORK SALUTE</button>
-            <button class="btn" onclick="go('/generator')" id="celGenBtn">CREATE PERSONALIZED GREETING →</button>
+            <button class="btn btn-gold" onclick="fireworkSalute()" id="celSaluteBtn" style="">🎆 FIREWORK SALUTE</button>
+            <button class="btn" onclick="go('/generator')" id="celGenBtn" style="">CREATE PERSONALIZED GREETING →</button>
             <button class="btn btn-ghost" onclick="replayCelebration()" id="celReplayBtn">REPLAY CELEBRATION</button>
-            <button class="btn btn-ghost" onclick="go('/')" id="celHomeBtn">BACK TO HOME</button>
+            <button class="btn btn-ghost" onclick="go('/')" id="celHomeBtn" style="">BACK TO HOME</button>
           </div>
         </div>
 
-        <div class="signature">
+        <div class="signature reveal" style="--i: 3;">
           <div class="small" style="letter-spacing:2px;">MADE WITH LOVE ❤️</div>
           <div class="sig-name">BY DAKSH PRAJAPATI</div>
           <div class="small" style="margin-top:4px;">Creating digital experiences. Spreading happiness.</div>
@@ -1000,11 +1110,11 @@
           <div>
             <div class="field">
               <label for="genTo" class="field-label" id="genToLbl">Recipient Name</label>
-              <input id="genTo" class="input" maxlength="36" placeholder="Friend" oninput="updateCardStudio()" />
+              <input id="genTo" class="input" maxlength="36" placeholder="Friend" oninput="updateCardStudio()">
             </div>
             <div class="field">
               <label for="genFrom" class="field-label" id="genFromLbl">Sender Name</label>
-              <input id="genFrom" class="input" maxlength="36" placeholder="Daksh Prajapati" oninput="updateCardStudio()" />
+              <input id="genFrom" class="input" maxlength="36" placeholder="Daksh Prajapati" oninput="updateCardStudio()">
             </div>
             <div class="field">
               <label for="genLang" class="field-label" id="genLangLbl">Card Language</label>
@@ -1057,7 +1167,7 @@
             <div class="actions">
               <button class="btn" onclick="downloadCardPng()" id="genDlBtn">DOWNLOAD PNG</button>
               <button class="btn btn-ghost" onclick="copyCardText()" id="genCopyBtn">COPY TEXT</button>
-              <a id="genWaLink" class="btn btn-wa" target="_blank" rel="noopener noreferrer">WHATSAPP</a>
+              <a id="genWaLink" class="btn btn-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=Dear%20Friend%2C%0A%0AWishing%20you%20a%20joyful%2C%20bright%2C%20and%20unforgettable%20Happy%20New%20Year%202027!%0A%0AHappy%20New%20Year%202027!%0A%E2%80%94%20Daksh%20Prajapati%20(NEW%20YEAR%20WISHES%20BY%20DAKSH%20PRAJAPATI)">WHATSAPP</a>
               <button class="btn btn-ghost" onclick="nativeShareCard()" id="genNativeBtn">SHARE IMAGE</button>
             </div>
           </div>
@@ -1066,12 +1176,13 @@
 
       <!-- PREV / NEXT NAVIGATION -->
       <div class="section-nav-footer">
-        <button class="btn btn-ghost" id="prevSecBtn" onclick="stepSection(-1)">← PREV</button>
-        <button class="btn btn-ghost" onclick="go('/')" id="homeShortBtn">HOME</button>
-        <button class="btn btn-ghost" id="nextSecBtn" onclick="stepSection(1)">NEXT →</button>
+        <button class="btn btn-ghost" id="prevSecBtn" onclick="stepSection(-1)" disabled="">← PREV</button>
+        <button class="btn btn-ghost" onclick="go('/')" id="homeShortBtn" style="">HOME</button>
+        <button class="btn btn-ghost" id="nextSecBtn" onclick="stepSection(1)" style="">NEXT →</button>
       </div>
     </main>
 
+    <div class="outro" aria-hidden="true">2027</div>
     <footer>
       <div>MADE WITH LOVE ❤️ BY DAKSH PRAJAPATI</div>
       <div>Creating digital experiences. Spreading happiness.</div>
@@ -1419,6 +1530,8 @@
 
       renderNav();
       window.scrollTo(0, 0);
+      const view = document.getElementById(sec.id);
+      [...view.children].forEach((el, i) => { el.classList.remove("reveal"); void el.offsetWidth; el.style.setProperty("--i", Math.min(i, 7)); el.classList.add("reveal"); });
 
       if (path === "/portal") runPortalBoot();
       if (path === "/report") startScan(false);
@@ -1429,7 +1542,7 @@
       if (path === "/generator") updateCardStudio();
     }
 
-    window.addEventListener("hashchange", () => renderSection(getPathFromHash()));
+    window.addEventListener("hashchange", () => { const p = getPathFromHash(); if (p !== currentPath) renderSection(p); });
 
     function toast(msg) {
       const el = document.getElementById("toast");
@@ -2081,7 +2194,7 @@
         if (st.z <= 0.02) { st.x = (Math.random() - 0.5) * 2; st.y = (Math.random() - 0.5) * 2; st.z = 1; }
         const sx = cx + (st.x / st.z) * (W * 0.38);
         const sy = cy + (st.y / st.z) * (H * 0.38);
-        bgCtx.fillStyle = `rgba(165, 243, 252, ${(1 - st.z) * 0.7})`;
+        bgCtx.fillStyle = `rgba(255, 214, 170, ${(1 - st.z) * 0.7})`;
         bgCtx.beginPath();
         bgCtx.arc(sx, sy, Math.max(0.4, (1 - st.z) * 2.1), 0, Math.PI * 2);
         bgCtx.fill();
@@ -2132,6 +2245,121 @@
       }, { passive: true });
     }
 
+    /* WebGL hero: 2027 assembles, turns, reacts to the pointer and scatters on scroll */
+    (() => {
+      const cv = document.getElementById("hero3d");
+      const gl = cv.getContext("webgl", { alpha: true, antialias: true });
+      function fallback() {
+        const g = cv.getContext("2d"); if (!g) return;
+        cv.width = 600; cv.height = 300; cv.style.objectFit = "contain";
+        g.fillStyle = "#ffb627"; g.font = "800 220px sans-serif"; g.textAlign = "center"; g.fillText("2027", 300, 230, 580);
+      }
+      if (!gl) return fallback();
+      const shader = (type, src) => { const sh = gl.createShader(type); gl.shaderSource(sh, src); gl.compileShader(sh); return sh; };
+      const pr = gl.createProgram();
+      gl.attachShader(pr, shader(gl.VERTEX_SHADER, `
+        attribute vec3 p; attribute float r; uniform float t, intro, sc, dpr; uniform vec2 m, res; varying float d;
+        void main() {
+          vec3 q = p;
+          float away = (1.0 - intro) + sc;
+          q += vec3(sin(r*91.0), cos(r*47.0), sin(r*23.0)) * away * 320.0;
+          q.z += sin(t*1.4 + r*6.28) * 4.0;
+          vec2 dm = q.xy - m; q.xy += normalize(dm + 0.001) * max(0.0, 55.0 - length(dm)) * 0.5;
+          float a = sin(t*0.45)*0.35 + m.x*0.0007;
+          q = vec3(q.x*cos(a) + q.z*sin(a), q.y, q.z*cos(a) - q.x*sin(a));
+          float f = 800.0 / (800.0 - q.z), k = min(res.x/640.0, res.y/260.0);
+          gl_Position = vec4(q.xy * f * k * 2.0 / res * vec2(1.0, -1.0), 0.0, 1.0);
+          gl_PointSize = (2.0 + r*2.5) * f * k * dpr * 1.2; d = clamp(q.z/60.0 + 0.6, 0.15, 1.0);
+        }`));
+      gl.attachShader(pr, shader(gl.FRAGMENT_SHADER, `
+        precision mediump float; varying float d;
+        void main() {
+          float a = smoothstep(0.5, 0.15, length(gl_PointCoord - 0.5)) * d;
+          gl_FragColor = vec4(mix(vec3(1.0, 0.71, 0.15), vec3(1.0, 0.95, 0.83), d*d*0.6) * a, a);
+        }`));
+      gl.linkProgram(pr);
+      if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
+      gl.useProgram(pr);
+      const U = n => gl.getUniformLocation(pr, n);
+      let n = 0, born = 0, mx = 999, my = 999;
+      function build() {
+        const off = document.createElement("canvas"); off.width = 600; off.height = 240;
+        const o = off.getContext("2d");
+        o.font = "800 240px 'Baloo 2', sans-serif"; o.textAlign = "center"; o.textBaseline = "middle"; o.fillText("2027", 300, 132, 580);
+        const px = o.getImageData(0, 0, 600, 240).data, v = [];
+        for (let y = 0; y < 240; y += 4)
+          for (let x = 0; x < 600; x += 4)
+            if (px[(y*600 + x)*4 + 3] > 128) v.push(x - 300, y - 120, (Math.random() - 0.5) * 50, Math.random());
+        n = v.length / 4;
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(v), gl.STATIC_DRAW);
+        [["p", 3, 0], ["r", 1, 12]].forEach(([name, size, at]) => { const l = gl.getAttribLocation(pr, name); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, size, gl.FLOAT, false, 16, at); });
+        gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+      }
+      function draw(now) {
+        const w = cv.clientWidth, h = cv.clientHeight; if (!w) return;
+        const dpr = Math.min(devicePixelRatio || 1, 2), still = reducedMotion();
+        if (cv.width !== Math.round(w*dpr) || cv.height !== Math.round(h*dpr)) { cv.width = Math.round(w*dpr); cv.height = Math.round(h*dpr); }
+        born = born || now;
+        const e = still ? 1 : Math.min(1, (now - born) / 1800);
+        gl.viewport(0, 0, cv.width, cv.height); gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.uniform1f(U("t"), still ? 0 : now / 1000);
+        gl.uniform1f(U("intro"), 1 - Math.pow(1 - e, 3));
+        gl.uniform1f(U("sc"), still ? 0 : Math.min(1, scrollY / (innerHeight * 0.7)));
+        gl.uniform1f(U("dpr"), dpr); gl.uniform2f(U("res"), w, h); gl.uniform2f(U("m"), mx, my);
+        gl.drawArrays(gl.POINTS, 0, n);
+      }
+      function loop(now) {
+        if (currentPath === "/" && !document.hidden) draw(now);
+        if (!reducedMotion()) requestAnimationFrame(loop);
+      }
+      cv.addEventListener("pointermove", ev => {
+        const b = cv.getBoundingClientRect(), k = Math.min(b.width/640, b.height/260);
+        mx = (ev.clientX - b.left - b.width/2) / k; my = (ev.clientY - b.top - b.height/2) / k;
+      });
+      cv.addEventListener("pointerleave", () => mx = my = 999);
+      const start = () => { build(); requestAnimationFrame(loop); };
+      document.fonts ? document.fonts.load("800 240px 'Baloo 2'").then(start, start) : start();
+      const redraw = () => reducedMotion() && requestAnimationFrame(draw);
+      addEventListener("resize", redraw); addEventListener("hashchange", redraw);
+    })();
+
+    /* Scroll-linked outro */
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      document.documentElement.style.setProperty("--end", max > 0 ? Math.max(0, Math.min(1, 1 - (max - scrollY) / 400)) : 1);
+    };
+    addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", onScroll); onScroll();
+
+    /* Button ripple and magnetic pull */
+    document.addEventListener("pointerdown", e => {
+      const b = e.target.closest(".btn"); if (!b || b.disabled || reducedMotion()) return;
+      const r = b.getBoundingClientRect(), d = document.createElement("span");
+      d.className = "ripple"; d.style.left = e.clientX - r.left + "px"; d.style.top = e.clientY - r.top + "px";
+      b.appendChild(d); setTimeout(() => d.remove(), 600);
+    });
+    if (matchMedia("(pointer: fine)").matches && !reducedMotion()) {
+      let last = null;
+      document.addEventListener("pointermove", e => {
+        const b = e.target.closest(".btn");
+        if (last && last !== b) last.style.translate = "";
+        last = b; if (!b || b.disabled) return;
+        const r = b.getBoundingClientRect();
+        b.style.translate = `${(e.clientX - r.left - r.width/2) * 0.08}px ${(e.clientY - r.top - r.height/2) * 0.18}px`;
+      });
+    }
+
+    /* 3D tilt on the envelope and gift */
+    if (matchMedia("(pointer: fine)").matches && !reducedMotion())
+      document.querySelectorAll(".envelope, .gift-box").forEach(el => {
+        el.classList.add("tilt");
+        el.addEventListener("pointermove", e => {
+          const b = el.getBoundingClientRect();
+          el.style.transform = `perspective(600px) rotateY(${((e.clientX - b.left) / b.width - .5) * 26}deg) rotateX(${(.5 - (e.clientY - b.top) / b.height) * 22}deg)`;
+        });
+        el.addEventListener("pointerleave", () => el.style.transform = "");
+      });
+
     /* Init */
     document.getElementById("muteBtn").textContent = soundOn ? "🔊" : "🔇";
     applyLanguage();
@@ -2139,5 +2367,6 @@
     renderSection(getPathFromHash());
     if (!reducedMotion()) animRaf = requestAnimationFrame(loopBg);
   </script>
-</body>
-</html>
+
+
+</body></html>
