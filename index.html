@@ -621,37 +621,6 @@
     .env-seal span { font-size: 0.55rem; letter-spacing: 1.4px; }
     .letter-text { white-space: pre-wrap; text-align: left; font-size: 0.96rem; line-height: 1.72; color: var(--pearl); min-height: 200px; margin: 0; font-family: inherit; }
 
-    /* Wish Wheel */
-    .wheel-wrap {
-      position: relative;
-      width: min(310px, 80vw);
-      height: min(310px, 80vw);
-      margin: 14px auto;
-      display: grid;
-      place-items: center;
-    }
-    .wheel-pointer {
-      position: absolute;
-      top: -10px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 0;
-      height: 0;
-      border-left: 13px solid transparent;
-      border-right: 13px solid transparent;
-      border-top: 24px solid var(--gold);
-      filter: drop-shadow(0 0 10px rgba(255, 211, 106, 0.85));
-      z-index: 4;
-    }
-    canvas#wheelCanvas {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      border: 3px solid rgba(220, 230, 241, 0.65);
-      box-shadow: 0 0 40px rgba(0, 229, 255, 0.25);
-      cursor: pointer;
-    }
-
     /* Surprise Gift Box */
     .gift-stage {
       width: 170px;
@@ -795,7 +764,7 @@
   <div class="wrap">
     <main class="card" id="mainCard">
       <div class="section-bar">
-        <span id="sectionChip" class="section-chip">01 / 12 · HOME</span>
+        <span id="sectionChip" class="section-chip">01 / 11 · HOME</span>
         <button class="ctrl-btn" style="min-height:34px;font-size:0.7rem;padding:4px 10px;" onclick="resetAllData()" id="resetStorageBtn">Reset Saved Data</button>
       </div>
 
@@ -905,31 +874,12 @@
             <button class="btn btn-ghost" id="skipLetterBtn" onclick="skipLetter()">REVEAL FULL LETTER</button>
             <button class="btn btn-ghost" onclick="nextLetterVariant()" id="letVarBtn">ANOTHER LETTER</button>
             <button class="btn btn-ghost" onclick="copyLetter()" id="letCopyBtn">COPY LETTER</button>
-            <button class="btn" onclick="go('/wheel')" id="letNextBtn">CONTINUE →</button>
+            <button class="btn" onclick="go('/gift')" id="letNextBtn">CONTINUE →</button>
           </div>
         </div>
       </section>
 
-      <!-- 7. NEW YEAR WISH WHEEL -->
-      <section id="sec-wheel" class="hidden">
-        <div class="eyebrow" id="whEyebrow">NEW YEAR WISH WHEEL · 2027</div>
-        <h2 id="whTitle">SPIN FOR YOUR 2027 BLESSING</h2>
-        <div class="wheel-wrap">
-          <div class="wheel-pointer" aria-hidden="true"></div>
-          <canvas id="wheelCanvas" width="340" height="340" tabindex="0" role="button" aria-label="Spin the 2027 Wish Wheel" onclick="spinWheel()" onkeydown="if(event.key==='Enter'||event.key===' ')spinWheel()"></canvas>
-        </div>
-        <div id="wheelResultBox" class="panel-box hidden" aria-live="polite">
-          <div id="wheelWinTitle" style="font-size:1.25rem;font-weight:700;color:var(--gold);"></div>
-          <p id="wheelWinWish" style="margin-top:6px;"></p>
-        </div>
-        <div class="actions">
-          <button class="btn btn-primary-mobile" id="spinBtn" onclick="spinWheel()">SPIN WHEEL</button>
-          <button class="btn btn-ghost hidden" id="wheelCopyBtn" onclick="copyWheelWish()">COPY WISH</button>
-          <button class="btn btn-ghost hidden" id="wheelShareBtn" onclick="shareWheelWish()">SHARE</button>
-        </div>
-      </section>
-
-      <!-- 8. SURPRISE GIFT BOX -->
+      <!-- 7. SURPRISE GIFT BOX -->
       <section id="sec-gift" class="hidden">
         <div class="eyebrow" id="gfEyebrow">INTERACTIVE SURPRISE GIFT</div>
         <h2 id="gfTitle">OPEN YOUR 2027 GIFT</h2>
@@ -1142,7 +1092,6 @@
       { path: "/wrapped", id: "sec-wrapped", key: "wrapped" },
       { path: "/lab", id: "sec-lab", key: "lab" },
       { path: "/letter", id: "sec-letter", key: "letter" },
-      { path: "/wheel", id: "sec-wheel", key: "wheel" },
       { path: "/gift", id: "sec-gift", key: "gift" },
       { path: "/capsule", id: "sec-capsule", key: "capsule" },
       { path: "/countdown", id: "sec-countdown", key: "countdown" },
@@ -1154,7 +1103,7 @@
       en: {
         nav: {
           home: "Home", portal: "Time Portal", report: "Life Report", wrapped: "2026 Wrapped",
-          lab: "Future Lab", letter: "Future Letter", wheel: "Wish Wheel", gift: "Surprise Gift",
+          lab: "Future Lab", letter: "Future Letter", gift: "Surprise Gift",
           capsule: "Time Capsule", countdown: "Countdown", celebration: "Celebration", generator: "Card Studio"
         },
         homeHeadline: "THE FUTURE<br />STARTS NOW.",
@@ -1165,7 +1114,6 @@
         labTitle: "WHAT DOES 2027 HAVE PLANNED FOR YOU?",
         labDisclaimer: "Playful fictional entertainment — not a genuine forecast.",
         letTitle: "A MESSAGE FROM YOUR FUTURE SELF",
-        whTitle: "SPIN FOR YOUR 2027 BLESSING",
         gfTitle: "OPEN YOUR 2027 GIFT",
         capTitle: "SEAL YOUR 2027 GOAL",
         cdTitle: "SAY GOODBYE<br />TO 2026.",
@@ -1175,7 +1123,7 @@
       gu: {
         nav: {
           home: "હોમ", portal: "ટાઇમ પોર્ટલ", report: "લાઇફ રિપોર્ટ", wrapped: "2026 રિકેપ",
-          lab: "ફ્યુચર લેબ", letter: "ભવિષ્ય પત્ર", wheel: "વિશ વ્હીલ", gift: "સરપ્રાઇઝ ગિફ્ટ",
+          lab: "ફ્યુચર લેબ", letter: "ભવિષ્ય પત્ર", gift: "સરપ્રાઇઝ ગિફ્ટ",
           capsule: "ટાઇમ કેપ્સ્યુલ", countdown: "કાઉન્ટડાઉન", celebration: "ઉજવણી", generator: "કાર્ડ સ્ટુડિયો"
         },
         homeHeadline: "ભવિષ્યની શરૂઆત<br />હવે થાય છે.",
@@ -1186,7 +1134,6 @@
         labTitle: "2027 માં તમારા માટે શું ખાસ છે?",
         labDisclaimer: "માત્ર મનોરંજન માટે રમુજી આગાહી — વાસ્તવિક ભવિષ્યવાણી નથી.",
         letTitle: "તમારા ભવિષ્ય તરફથી એક સંદેશ",
-        whTitle: "તમારા 2027 આશીર્વાદ માટે ચક્ર ફેરવો",
         gfTitle: "તમારી 2027 ગિફ્ટ ખોલો",
         capTitle: "તમારો 2027 લક્ષ્ય સુરક્ષિત કરો",
         cdTitle: "2026 ને<br />અલવિદા કહો.",
@@ -1196,7 +1143,7 @@
       hi: {
         nav: {
           home: "होम", portal: "टाइम पोर्टल", report: "लाइफ रिपोर्ट", wrapped: "2026 रैप्ड",
-          lab: "फ्यूचर लैब", letter: "भविष्य पत्र", wheel: "विश व्हील", gift: "सरप्राइज गिफ्ट",
+          lab: "फ्यूचर लैब", letter: "भविष्य पत्र", gift: "सरप्राइज गिफ्ट",
           capsule: "टाइम कैप्सूल", countdown: "काउंटडाउन", celebration: "जश्न", generator: "कार्ड स्टूडियो"
         },
         homeHeadline: "भविष्य की शुरुआत<br />अब होती है।",
@@ -1207,7 +1154,6 @@
         labTitle: "2027 ने आपके लिए क्या सोचा है?",
         labDisclaimer: "केवल मनोरंजन के लिए — यह वास्तविक भविष्यवाणी नहीं है।",
         letTitle: "आपके भविष्य से एक संदेश",
-        whTitle: "अपने 2027 आशीर्वाद के लिए पहिया घुमाएं",
         gfTitle: "अपना 2027 उपहार खोलें",
         capTitle: "अपना 2027 लक्ष्य सील करें",
         cdTitle: "2026 को<br />अलविदा कहें।",
@@ -1269,17 +1215,6 @@
     const LETTERS = [
       `Hey!\n\nIt's December 2027, and look how far you've come.\n\nRemember the dreams you had at the start of this year? Keep believing in them.\n\nYou didn't need to have everything figured out — you just needed the courage to keep moving forward.\n\nWith hope,\nYour Future Self.`,
       `Dear You,\n\nWriting to you from the end of 2027. The days that felt uncertain turned into the chapters that shaped your strength.\n\nThank you for staying kind, curious, and brave.\n\nAlways proud of you,\nFuture Self (Dec 2027).`
-    ];
-
-    const WHEEL_ITEMS = [
-      { label: "Happiness", color: "#00e5ff", wish: "May 2027 overflow with genuine smiles and joyful mornings!" },
-      { label: "Success", color: "#38bdf8", wish: "May every effort you invest in 2027 multiply into success!" },
-      { label: "Peace", color: "#a5f3fc", wish: "May calm minds and peaceful nights stay with you all year." },
-      { label: "Friendship", color: "#a78bfa", wish: "May loyal friends and warm memories surround you in 2027." },
-      { label: "Opportunities", color: "#ffd36a", wish: "May exciting new doors open effortlessly for you in 2027!" },
-      { label: "Adventure", color: "#22d3ee", wish: "May 2027 take you to inspiring places and bold experiences." },
-      { label: "Creativity", color: "#818cf8", wish: "May fresh ideas flow freely and turn into reality!" },
-      { label: "Confidence", color: "#f59e0b", wish: "May you step into every room in 2027 knowing your worth!" }
     ];
 
     const GIFT_MESSAGES = [
@@ -1399,7 +1334,6 @@
       document.getElementById("labTitle").textContent = t.labTitle;
       document.getElementById("labDisclaimer").textContent = t.labDisclaimer;
       document.getElementById("letTitle").textContent = t.letTitle;
-      document.getElementById("whTitle").textContent = t.whTitle;
       document.getElementById("gfTitle").textContent = t.gfTitle;
       document.getElementById("capTitle").textContent = t.capTitle;
       document.getElementById("cdTitle").innerHTML = t.cdTitle;
@@ -1417,7 +1351,7 @@
       pills.innerHTML = SECTIONS.map(s =>
         `<button class="nav-pill ${s.path === currentPath ? "active" : ""}" onclick="go('${s.path}')">${t.nav[s.key]}</button>`
       ).join("");
-      drawer.innerHTML = `<div class="drawer-head"><span>NAVIGATION · 12 EXPERIENCES</span><button class="ctrl-btn" style="min-height:34px;padding:4px 10px;" onclick="closeDrawer()" aria-label="Close menu">✕</button></div>` +
+      drawer.innerHTML = `<div class="drawer-head"><span>NAVIGATION · 11 EXPERIENCES</span><button class="ctrl-btn" style="min-height:34px;padding:4px 10px;" onclick="closeDrawer()" aria-label="Close menu">✕</button></div>` +
         SECTIONS.map((s, i) =>
           `<button class="drawer-item ${s.path === currentPath ? "active" : ""}" onclick="go('${s.path}')"><span>${String(i + 1).padStart(2, "0")} · ${t.nav[s.key]}</span><span>→</span></button>`
         ).join("");
@@ -1478,7 +1412,7 @@
 
       SECTIONS.forEach(s => document.getElementById(s.id).classList.toggle("hidden", s.path !== path));
       document.getElementById("mainCard").classList.toggle("gold-theme", path === "/celebration");
-      document.getElementById("sectionChip").textContent = `${String(idx + 1).padStart(2, "0")} / 12 · ${t.nav[sec.key].toUpperCase()}`;
+      document.getElementById("sectionChip").textContent = `${String(idx + 1).padStart(2, "0")} / 11 · ${t.nav[sec.key].toUpperCase()}`;
       document.getElementById("journeyFill").style.width = ((idx + 1) / SECTIONS.length) * 100 + "%";
       document.getElementById("prevSecBtn").disabled = idx === 0;
       document.getElementById("nextSecBtn").disabled = idx === SECTIONS.length - 1;
@@ -1489,7 +1423,6 @@
       if (path === "/portal") runPortalBoot();
       if (path === "/report") startScan(false);
       if (path === "/wrapped") renderWrapped();
-      if (path === "/wheel") drawWheel();
       if (path === "/capsule") renderCapsule();
       if (path === "/countdown") renderCountdownSection();
       if (path === "/celebration") fireworkSalute();
@@ -1809,93 +1742,7 @@
     function copyLetter() { copyText(LETTERS[letterVarIdx], "Letter Copied!"); }
 
     /* =========================================================================
-       11. SECTION 7: NEW YEAR WISH WHEEL
-       ========================================================================= */
-    let wheelAngle = 0, spinning = false, lastWheelItem = null;
-    function drawWheel() {
-      const c = document.getElementById("wheelCanvas");
-      if (!c) return;
-      const g = c.getContext("2d");
-      const cx = c.width / 2, cy = c.height / 2, r = c.width / 2 - 8;
-      const slice = (Math.PI * 2) / WHEEL_ITEMS.length;
-      g.clearRect(0, 0, c.width, c.height);
-
-      WHEEL_ITEMS.forEach((item, i) => {
-        const start = wheelAngle + i * slice;
-        const end = start + slice;
-        g.beginPath();
-        g.moveTo(cx, cy);
-        g.arc(cx, cy, r, start, end);
-        g.closePath();
-        g.fillStyle = i % 2 === 0 ? "#0c2240" : "#122e54";
-        g.fill();
-        g.strokeStyle = item.color;
-        g.lineWidth = 2;
-        g.stroke();
-
-        g.save();
-        g.translate(cx, cy);
-        g.rotate(start + slice / 2);
-        g.fillStyle = "#f8fafc";
-        g.font = "bold 14px sans-serif";
-        g.textAlign = "right";
-        g.fillText(item.label, r - 18, 5);
-        g.restore();
-      });
-
-      g.beginPath();
-      g.arc(cx, cy, 24, 0, Math.PI * 2);
-      g.fillStyle = "#050b18";
-      g.fill();
-      g.strokeStyle = "#00e5ff";
-      g.lineWidth = 3;
-      g.stroke();
-    }
-
-    function spinWheel() {
-      if (spinning) return;
-      spinning = true;
-      document.getElementById("spinBtn").disabled = true;
-      playTone(540, 0.14, 0.12);
-
-      const extraSpins = Math.PI * 2 * (5 + Math.random() * 3);
-      const startAngle = wheelAngle;
-      const dur = reducedMotion() ? 200 : 3400;
-      const t0 = performance.now();
-
-      function frame(now) {
-        const p = Math.min(1, (now - t0) / dur);
-        const ease = 1 - Math.pow(1 - p, 3);
-        wheelAngle = startAngle + extraSpins * ease;
-        drawWheel();
-        if (p < 1) {
-          requestAnimationFrame(frame);
-        } else {
-          spinning = false;
-          document.getElementById("spinBtn").disabled = false;
-          document.getElementById("spinBtn").textContent = "SPIN AGAIN";
-          // Pointer is at top (-PI/2)
-          const slice = (Math.PI * 2) / WHEEL_ITEMS.length;
-          const norm = ((-Math.PI / 2 - wheelAngle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
-          const idx = Math.floor(norm / slice) % WHEEL_ITEMS.length;
-          lastWheelItem = WHEEL_ITEMS[idx];
-
-          document.getElementById("wheelResultBox").classList.remove("hidden");
-          document.getElementById("wheelWinTitle").textContent = `✦ ${lastWheelItem.label.toUpperCase()} ✦`;
-          document.getElementById("wheelWinWish").textContent = lastWheelItem.wish;
-          document.getElementById("wheelCopyBtn").classList.remove("hidden");
-          document.getElementById("wheelShareBtn").classList.remove("hidden");
-          fireworkSalute();
-          playTone(880, 0.3, 0.15);
-        }
-      }
-      requestAnimationFrame(frame);
-    }
-    function copyWheelWish() { if (lastWheelItem) copyText(`🎡 2027 Wish Wheel (${lastWheelItem.label}): ${lastWheelItem.wish}`, "Wish Copied!"); }
-    function shareWheelWish() { if (lastWheelItem) shareText(`🎡 My 2027 Wish Wheel landed on ${lastWheelItem.label}: "${lastWheelItem.wish}"\n— NEW YEAR WISHES BY DAKSH PRAJAPATI`); }
-
-    /* =========================================================================
-       12. SECTION 8: SURPRISE GIFT BOX
+       11. SECTION 7: SURPRISE GIFT BOX
        ========================================================================= */
     let currentGift = GIFT_MESSAGES[0];
     function openGift() {
@@ -2289,7 +2136,6 @@
     document.getElementById("muteBtn").textContent = soundOn ? "🔊" : "🔇";
     applyLanguage();
     updateCardStudio(true);
-    drawWheel();
     renderSection(getPathFromHash());
     if (!reducedMotion()) animRaf = requestAnimationFrame(loopBg);
   </script>
